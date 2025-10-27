@@ -4,8 +4,6 @@ description: Reflection and Transmission; Integral Transform Solution; Source in
 file: /courses/2-068-computational-ocean-acoustics-13-853-spring-2003/fdf588754b87eb61184b9b98249328ef_lect_42.pdf
 file_size: 910426
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

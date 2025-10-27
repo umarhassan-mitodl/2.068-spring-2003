@@ -4,8 +4,6 @@ description: Mathematical Derivation, Model Expansion of the Green's Function
 file: /courses/2-068-computational-ocean-acoustics-13-853-spring-2003/725a6f69e7106559edeedb1e0a54c3f3_lect_113.pdf
 file_size: 1095790
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

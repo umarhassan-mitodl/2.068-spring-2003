@@ -4,8 +4,6 @@ description: ''
 file: /courses/2-068-computational-ocean-acoustics-13-853-spring-2003/85ab3ecae16bbb6b510fdd67818b0699_lect_1.pdf
 file_size: 1212296
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/

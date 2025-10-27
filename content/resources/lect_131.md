@@ -4,8 +4,6 @@ description: 'Normal Modes: Munk profile, Numerical Approaches'
 file: /courses/2-068-computational-ocean-acoustics-13-853-spring-2003/7d5ede925ec798800e70768bca0ffd51_lect_131.pdf
 file_size: 875938
 file_type: application/pdf
-hide_download: true
-hide_download_original: null
 learning_resource_types:
 - Lecture Notes
 license: https://creativecommons.org/licenses/by-nc-sa/4.0/
